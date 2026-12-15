@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>彩虹影院_彩虹影院今日影讯与排片_彩虹影院在线选座观影指南</title>
+<meta name="description" content="彩虹影院官方网站，提供彩虹影院今日影讯、实时排片查询、在线选座与观影优惠，覆盖激光厅、巨幕厅与亲子厅，让每一次观影都更省心舒心。">
+<meta name="keywords" content="彩虹影院,彩虹影院影讯,彩虹影院排片,彩虹影院在线选座">
+<link rel="canonical" href="https://www.caihongyingyuan.example/">
+<meta property="og:title" content="彩虹影院 - 让光影回归日常的好影院">
+<meta property="og:description" content="彩虹影院今日影讯、排片与在线选座一站搞定，激光厅、巨幕厅、亲子厅全面开放。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#1f6feb;
+    --brand-deep:#0f3f8f;
+    --accent:#ff6a3d;
+    --accent-soft:#ffe3d8;
+    --mint:#12b3a6;
+    --ink:#12203a;
+    --ink-2:#3a4a66;
+    --line:#dbe4f0;
+    --bg:#f5f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(18,32,58,.10);
+    --shadow-sm:0 4px 14px rgba(18,32,58,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.9vw + 12px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  h1,h2,h3{line-height:1.35;color:var(--ink);letter-spacing:.2px}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);margin:0 0 .5em}
+  h2{font-size:clamp(1.35rem,2.2vw,2rem);margin:0 0 .6em}
+  h3{font-size:clamp(1.05rem,1.4vw,1.25rem);margin:0 0 .4em}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;
+    padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:200;
+  }
+  .skip:focus{left:0}
+
+  /* ===== 顶部提示条 ===== */
+  .topbar{
+    background:linear-gradient(90deg,var(--brand-deep),var(--brand) 60%,var(--mint));
+    color:#eef4ff;font-size:.86rem;
+  }
+  .topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;padding:.5rem 0}
+  .topbar strong{color:#fff}
+
+  /* ===== 头部与导航 ===== */
+  header.site{
+    position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep);flex:0 0 auto}
+  .logo:hover{text-decoration:none;color:var(--brand-deep)}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:conic-gradient(from 200deg,#ff6a3d,#f7c948,#12b3a6,#1f6feb,#8b5cf6,#ff6a3d);
+    display:grid;place-items:center;box-shadow:var(--shadow-sm);
+  }
+  .logo-mark::after{content:"";width:14px;height:14px;border-radius:50%;background:#fff}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+    font-size:.95rem;font-weight:600;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#eef3ff;color:var(--brand-deep);text-decoration:none}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .nav-tools{display:flex;align-items:center;gap:.5rem}
+  .btn{
+    border:1px solid transparent;border-radius:10px;padding:.55rem 1rem;font:inherit;font-weight:700;
+    cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+    font-size:.93rem;
+  }
+  .btn:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px);box-shadow:var(--shadow-sm);color:#fff}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .nav-toggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:42px;cursor:pointer;padding:0;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.2s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(1100px 520px at 12% -10%,rgba(255,106,61,.55),transparent 60%),
+      radial-gradient(900px 520px at 88% 0%,rgba(18,179,166,.5),transparent 60%),
+      linear-gradient(150deg,#0f3f8f,#12203a 70%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.055) 0 2px,transparent 2px 26px);
+    opacity:.6;
+  }
+  .hero .wrap{position:relative;z-index:1;display:grid;gap:2rem;grid-template-columns:1fr}
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.28);color:#eaf2ff;font-size:.85rem;font-weight:700;
+    padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+  .hero p.lead{font-size:clamp(1rem,1.35vw,1.14rem);color:#d9e6ff;max-width:52ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin-top:2rem;
+  }
+  .stat{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);
+    border-radius:14px;padding:.9rem 1rem;
+  }
+  .stat b{display:block;font-size:clamp(1.3rem,2.2vw,1.7rem);color:#fff;line-height:1.2}
+  .stat span{font-size:.85rem;color:#cfe0ff}
+  .hero-visual{
+    border-radius:20px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.35);
+    border:1px solid rgba(255,255,255,.22);background:#0b1b33;
+  }
+  .hero-visual img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+  /* ===== 通用 section ===== */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+  section.alt{background:#eef3fb}
+  .sec-head{max-width:70ch;margin-bottom:1.6rem}
+  .sec-head .kicker{
+    display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+    color:var(--brand);text-transform:uppercase;margin-bottom:.4rem;
+  }
+  .sec-head p{color:var(--ink-2);margin-bottom:0}
+
+  /* ===== 影讯筛选 ===== */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem;box-shadow:var(--shadow-sm);
+  }
+  .filter-bar input[type="search"]{
+    flex:1 1 220px;min-width:180px;padding:.6rem .85rem;border:1px solid var(--line);
+    border-radius:10px;font:inherit;background:#fbfdff;color:var(--ink);
+  }
+  .filter-bar input[type="search"]:focus{outline:3px solid rgba(31,111,235,.32);border-color:var(--brand)}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+    font:inherit;font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip:focus-visible{outline:3px solid rgba(31,111,235,.4);outline-offset:2px}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+  /* ===== 影片卡片网格 ===== */
+  .grid-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0ef}
+  .card-media{position:relative;background:#dfe8f6}
+  .card-media img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .card-badge{
+    position:absolute;top:.6rem;left:.6rem;background:rgba(12,32,66,.82);color:#fff;
+    font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+  }
+  .card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{margin:0;font-size:1.05rem}
+  .card-meta{font-size:.85rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.35rem}
+  .tag{background:#eef3ff;color:var(--brand-deep);border-radius:6px;padding:.1rem .45rem;font-size:.78rem;font-weight:700}
+  .card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.4rem}
+  .like{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+    font:inherit;font-size:.85rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  }
+  .like:hover{border-color:var(--accent);color:var(--accent)}
+  .like[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b8371a}
+  .likes-num{font-variant-numeric:tabular-nums}
+
+  /* ===== 厅型介绍 ===== */
+  .grid-halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+  .hall{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;box-shadow:var(--shadow-sm);transition:.2s;
+  }
+  .hall:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .hall-ico{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+    background:linear-gradient(135deg,#e7f0ff,#d6f5f1);margin-bottom:.7rem;
+  }
+  .hall ul{margin:.5rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+  .hall ul li{margin-bottom:.25rem}
+
+  /* ===== 文章/资讯 ===== */
+  .news{display:grid;grid-template-columns:1fr;gap:1.2rem}
+  .post{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm);
+  }
+  .post h3{margin-bottom:.35rem}
+  .post .meta{font-size:.83rem;color:#6b7b96;margin-bottom:.5rem}
+  .post p{color:var(--ink-2);margin-bottom:.6rem}
+  .post .more{font-weight:700;font-size:.9rem}
+
+  /* ===== 优惠/套餐表 ===== */
+  .table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+  caption{text-align:left;padding:.9rem 1rem 0;font-weight:800;color:var(--ink)}
+  th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:#eef3ff;color:var(--brand-deep);font-weight:800;white-space:nowrap}
+  tbody tr:hover{background:#f7fafe}
+  tbody tr:last-child td{border-bottom:none}
+  .price{color:var(--accent);font-weight:800;white-space:nowrap}
+
+  /* ===== 观影贴士（FAQ） ===== */
+  .faq{display:grid;gap:.7rem}
+  details{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:.85rem 1.05rem;box-shadow:var(--shadow-sm);
+  }
+  details[open]{border-color:#bcd0ef}
+  summary{
+    cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;
+    justify-content:space-between;gap:1rem;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+  details[open] summary::after{content:"－"}
+  summary:focus-visible{outline:3px solid rgba(31,111,235,.4);outline-offset:3px;border-radius:8px}
+  details .ans{margin-top:.7rem;color:var(--ink-2);font-size:.94rem}
+
+  /* ===== 数据/口碑 ===== */
+  .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem}
+  .stat-card{
+    background:linear-gradient(160deg,#0f3f8f,#1f6feb);color:#fff;border-radius:var(--radius);
+    padding:1.2rem;box-shadow:var(--shadow-sm);
+  }
+  .stat-card b{display:block;font-size:1.7rem;line-height:1.2}
+  .stat-card span{font-size:.88rem;color:#d5e4ff}
+  blockquote{
+    margin:1.4rem 0 0;background:var(--card);border-left:5px solid var(--accent);
+    border-radius:0 12px 12px 0;padding:1rem 1.2rem;box-shadow:var(--shadow-sm);color:var(--ink-2);
+  }
+  blockquote footer{font-size:.85rem;color:#6b7b96;margin-top:.4rem}
+
+  /* ===== 联系/预约 ===== */
+  .contact-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+  .contact-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow-sm);
+  }
+  .contact-card dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;font-size:.94rem;margin:0}
+  .contact-card dt{font-weight:700;color:var(--brand-deep)}
+  .contact-card dd{margin:0;color:var(--ink-2)}
+  .form-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+  .form-row label{font-size:.86rem;font-weight:700;color:var(--ink-2);display:block;margin-bottom:.25rem}
+  .form-row input,.form-row select{
+    width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+    font:inherit;background:#fbfdff;color:var(--ink);
+  }
+  .form-row .fld{flex:1 1 180px;min-width:160px}
+  .form-msg{font-size:.9rem;font-weight:700;color:var(--mint);margin:.8rem 0 0;min-height:1.4em}
+
+  /* ===== 页脚 ===== */
+  footer.site{background:#12203a;color:#c3d2ea;padding:2.4rem 0 1.4rem;margin-top:.5rem}
+  footer.site a{color:#cfe0ff}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+  .foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .foot-grid li{margin-bottom:.35rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    font-size:.83rem;color:#93a7c6;display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;
+  }
+
+  /* ===== 浮动工具 ===== */
+  .float-tools{position:fixed;right:1rem;bottom:1.1rem;z-index:90;display:flex;flex-direction:column;gap:.5rem}
+  .float-btn{
+    width:46px;height:46px;border-radius:13px;border:1px solid var(--line);background:#fff;
+    box-shadow:var(--shadow);cursor:pointer;font-size:1.05rem;color:var(--brand-deep);
+    display:grid;place-items:center;transition:.18s;opacity:0;pointer-events:none;
+  }
+  .float-btn.show{opacity:1;pointer-events:auto}
+  .float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+  .float-btn:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#12203a;color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;font-weight:600;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:150;max-width:90vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ===== 响应式 ===== */
+  @media (min-width:768px){
+    .hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center}
+    .hero-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .news{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .contact-grid{grid-template-columns:1.05fr .95fr}
+    .foot-grid{grid-template-columns:1.6fr 1fr 1fr}
+  }
+  @media (min-width:1024px){
+    .news{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .foot-grid{grid-template-columns:2fr 1fr 1fr 1.2fr}
+  }
+  @media (max-width:900px){
+    .nav-toggle{display:block;margin-left:auto}
+    .nav-tools{order:3}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{padding:.7rem .8rem;font-size:1rem}
+    .logo{font-size:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>彩虹影院</strong> · 今日影讯已更新，激光厅与巨幕厅黄金场次同步开放选座</span>
+    <span>营业时间 09:30–24:00 · 客服热线 400-800-6688</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="彩虹影院首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>彩虹影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#nowshowing">今日影讯</a></li>
+        <li><a href="#halls">影厅体验</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#tickets">票务套餐</a></li>
+        <li><a href="#faq">观影贴士</a></li>
+        <li><a href="#visit">到店与预约</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-primary" id="quickBook">在线选座</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ========== HERO ========== -->
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">🎬 彩虹影院 · 城市社区型精品影城</span>
+        <h1>彩虹影院，把一场电影过成一段舒服的时光</h1>
+        <p class="lead">在彩虹影院，看片不只是挑一场时间。我们从屏幕、声场、座椅到空气与光线，把两小时的观影拆成一整套可以信赖的体验。今日影讯、实时排片、在线选座和优惠套餐，都能在这一个页面里查清楚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#nowshowing">查看今日影讯</a>
+          <a class="btn btn-ghost" href="#halls">了解影厅区别</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><span>个影厅同步排片</span></div>
+          <div class="stat"><b>4K</b><span>激光放映主机</span></div>
+          <div class="stat"><b>8.2</b><span>分会员综合满意度</span></div>
+          <div class="stat"><b>0</b><span>线上选座附加费</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" width="1200" height="750" loading="eager" alt="彩虹影院放映厅内景，观众席与银幕灯光柔和分布">
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 今日影讯 ========== -->
+  <section id="nowshowing">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Today's Screenings</span>
+        <h2>彩虹影院今日影讯与排片一览</h2>
+        <p>以下为彩虹影院当日重点影片与场次信息。你可以用搜索框按片名或类型快速筛选，也可以点击标签只看某一类影片。所有场次信息以到店当日公告与购票页面为准，上映时间可能因片长与厅型略有差异。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="filmSearch" class="sr-only" style="position:absolute;left:-9999px">搜索影片</label>
+        <input type="search" id="filmSearch" placeholder="搜索片名、类型或影厅，例如：悬疑 / 巨幕" aria-describedby="filterNote">
+        <div class="chips" role="group" aria-label="按类型筛选影片">
+          <button class="chip" type="button" data-filter="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" type="button" data-filter="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" type="button" data-filter="动画" aria-pressed="false">动画</button>
+          <button class="chip" type="button" data-filter="动作" aria-pressed="false">动作</button>
+          <button class="chip" type="button" data-filter="爱情" aria-pressed="false">爱情</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前展示全部影片，共 8 部。</p>
+
+      <div class="grid-films" id="filmGrid">
+        <article class="card" data-cat="剧情" data-keywords="冬港来信 剧情 激光厅 文艺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院激光厅放映中的影片画面，观众专注看向银幕">
+            <span class="card-badge">激光厅</span>
+          </div>
+          <div class="card-body">
+            <h3>冬港来信</h3>
+            <div class="card-meta"><span class="tag">剧情</span><span>13:20 / 16:05 / 19:30</span></div>
+            <p>一封迟到十二年的信，让一座北方港口小城的旧事重新浮出水面。片长 118 分钟，适合安静地看完。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">326</span></button>
+              <span class="tag">120 元起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-keywords="雾中第七夜 悬疑 巨幕 推理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院巨幕厅银幕亮起，悬疑影片开场前的观众席">
+            <span class="card-badge">巨幕厅</span>
+          </div>
+          <div class="card-body">
+            <h3>雾中第七夜</h3>
+            <div class="card-meta"><span class="tag">悬疑</span><span>14:10 / 17:40 / 21:15</span></div>
+            <p>连续七夜起雾的江边小镇，三名目击者给出三份互相矛盾的证词。结尾反转一镜到底。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">512</span></button>
+              <span class="tag">130 元起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-keywords="云上邮差 动画 亲子厅 合家欢">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554260570-9140fd3b7614?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院亲子厅内儿童与家长一起观看动画影片">
+            <span class="card-badge">亲子厅</span>
+          </div>
+          <div class="card-body">
+            <h3>云上邮差</h3>
+            <div class="card-meta"><span class="tag">动画</span><span>10:30 / 15:00 / 18:20</span></div>
+            <p>会飞的邮差和一只迷路的小猫，穿越云层送出一整季的明信片。全片 84 分钟，配有中文字幕与简易粤语配音版。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">408</span></button>
+              <span class="tag">95 元起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动作" data-keywords="钢铁回响 动作 杜比 音效">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院杜比声效厅，动作影片高速镜头在银幕上呈现">
+            <span class="card-badge">杜比声效</span>
+          </div>
+          <div class="card-body">
+            <h3>钢铁回响</h3>
+            <div class="card-meta"><span class="tag">动作</span><span>12:50 / 16:40 / 20:25</span></div>
+            <p>夜班调度员被迫接下一宗跨城护送任务。全片分贝动态范围大，建议选择后排中间区域。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">274</span></button>
+              <span class="tag">125 元起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="爱情" data-keywords="南方暖气 爱情 标准厅 周末">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院标准厅观众入场，荧幕上光影柔和">
+            <span class="card-badge">标准厅</span>
+          </div>
+          <div class="card-body">
+            <h3>南方暖气</h3>
+            <div class="card-meta"><span class="tag">爱情</span><span>11:20 / 14:45 / 19:05</span></div>
+            <p>两个在城中村合租的年轻人，靠一台旧空调过完一整个夏天。生活流的对白，节奏轻缓。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">231</span></button>
+              <span class="tag">90 元起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-keywords="十七号房客 悬疑 激光厅 深夜场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院深夜场次放映厅，座椅排列整齐光线昏暗">
+            <span class="card-badge">深夜场</span>
+          </div>
+          <div class="card-body">
+            <h3>十七号房客</h3>
+            <div class="card-meta"><span class="tag">悬疑</span><span>18:50 / 22:30</span></div>
+            <p>老式公寓的第十七个房间，每个住户都说自己只住过一晚。适合喜欢慢节奏推理的观众。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">365</span></button>
+              <span class="tag">118 元起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-keywords="水线之上 剧情 导演场 映后谈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516405055678-cbb1e2f4f7d2?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院映后谈活动现场，导演在银幕前与观众交流">
+            <span class="card-badge">导演场</span>
+          </div>
+          <div class="card-body">
+            <h3>水线之上</h3>
+            <div class="card-meta"><span class="tag">剧情</span><span>16:15 / 20:00</span></div>
+            <p>堤坝修到一半，村子里的水位却开始下降。20:00 场次含 20 分钟映后交流，需提前预约座位。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">447</span></button>
+              <span class="tag">138 元起</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-keywords="猫在屋顶 动画 亲子厅 周末早场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" width="800" height="450" loading="lazy" alt="彩虹影院周末早场，亲子厅内一大一小两位观众就座">
+            <span class="card-badge">周末早场</span>
+          </div>
+          <div class="card-body">
+            <h3>猫在屋顶</h3>
+            <div class="card-meta"><span class="tag">动画</span><span>09:50 / 13:05</span></div>
+            <p>整座城市的猫在午夜集体搬上屋顶，只为赶一场只有月亮才看得见的演出。片长 79 分钟。</p>
+            <div class="card-foot">
+              <button class="like" type="button" aria-pressed="false">♡ 想看的 <span class="likes-num">189</span></button>
+              <span class="tag">88 元起</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 影厅体验 ========== -->
+  <section class="alt" id="halls">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Hall Experience</span>
+        <h2>彩虹影院影厅选择：不是越贵越好，是选对</h2>
+        <p>彩虹影院把影厅按内容类型、座椅间距与声学配置分成几类。同样的影片在不同厅里看到的细节不同，选厅建议结合片长、音效密度、是否带孩子、是否带长辈一起判断。</p>
+      </div>
+      <div class="grid-halls">
+        <div class="hall">
+          <div class="hall-ico" aria-hidden="true">🎞️</div>
+          <h3>激光标准厅</h3>
+          <p>彩虹影院主力厅型，2K 激光放映，亮度与色温稳定，长时间观看不易疲劳。</p>
+          <ul>
+            <li>排间距 1.15 米，膝部空间宽松</li>
+            <li>中区最佳视距 8–11 米</li>
+            <li>适合剧情片、爱情片与日常补片</li>
+          </ul>
+        </div>
+        <div class="hall">
+          <div class="hall-ico" aria-hidden="true">🎥</div>
+          <h3>巨幕厅</h3>
+          <p>幕宽 18.6 米，银幕弧度经过重新校平，视野边界更柔和，动作与悬疑片的空间感更明确。</p>
+          <ul>
+            <li>双机同步放映，亮度均匀</li>
+            <li>7.1 声道环绕，低频有独立分频</li>
+            <li>建议坐第 5–7 排中线附近</li>
+          </ul>
+        </div>
+        <div class="hall">
+          <div class="hall-ico" aria-hidden="true">👨‍👩‍👧</div>
+          <h3>亲子厅</h3>
+          <p>彩虹影院为带孩子的家庭单独设置的厅型，音量整体下调，灯光保留微亮地脚灯。</p>
+          <ul>
+            <li>儿童坐垫与可翻折扶手</li>
+            <li>间奏 20 分钟便民通道</li>
+            <li>提供字幕放大与简易版放映</li>
+          </ul>
+        </div>
+        <div class="hall">
+          <div class="hall-ico" aria-hidden="true">🔊</div>
+          <h3>杜比声效厅</h3>
+          <p>面向强音效影片，独立声学墙体与隔音门，减少厅间串音，动态范围表现更完整。</p>
+          <ul>
+            <li>座椅带头枕可调</li>
+            <li>银幕与音响经季度校准</li>
+            <li>适合动作片、灾难片与音乐片</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 观影资讯 ========== -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cinema Journal</span>
+        <h2>彩虹影院观影资讯与片单点评</h2>
+        <p>彩虹影院运营团队每周整理一次观影参考，包含新片看点、厅型建议与常见观影疑问，帮你在出门前就把场次和座位想清楚。</p>
+      </div>
+      <div class="news">
+        <article class="post">
+          <h3>本周彩虹影院看点：三部影片撑起不同情绪的夜晚</h3>
+          <p class="meta">2026 年 12 月 3 日 · 影讯编辑组</p>
+          <p>本周彩虹影院的排片重心落在《冬港来信》与《雾中第七夜》两部作品上。前者节奏缓慢但情绪收得紧，适合工作日晚间放松；后者依赖声场与剪辑节奏，巨幕厅与杜比声效厅的差异会非常明显。带孩子的家庭可以直接锁定亲子厅的《云上邮差》，片长适中，散场时间也友好。</p>
+          <p>如果只想随便看一部，建议参考“想看的”数字高的场次，通常意味着观众自发推荐的意愿更强。彩虹影院也会在每周五更新一次映后交流场次，座位有限，建议提前在线选座。</p>
+          <a class="more" href="#nowshowing">查看相关场次 →</a>
+        </article>
+
+        <article class="post">
+          <h3>彩虹影院选座经验：第几排才是“黄金座位”</h3>
+          <p class="meta">2026 年 12 月 1 日 · 影厅运营组</p>
+          <p>不少人买彩虹影院的票时习惯性勾选正中，其实正中未必最好。以巨幕厅为例，银幕较宽，太靠前容易产生颈部疲劳，中区第 5 到第 7 排、略偏离中线的位置反而视野最稳。亲子厅则相反，后排靠近通道的位置更方便孩子中途走动，也不容易遮挡他人。</p>
+          <p>杜比声效厅的低频集中在靠前区域，对声音敏感或偏头痛的观众，可以选择中后排并靠侧一点。标准厅的座位坡度平缓，前后差异不大，挑中间偏后即可保证不抬头。</p>
+          <a class="more" href="#halls">了解各厅型座位 →</a>
+        </article>
+
+        <article class="post">
+          <h3>彩虹影院票务提醒：会员日、学生证与团体票怎么用</h3>
+          <p class="meta">2026 年 11 月 28 日 · 票务服务组</p>
+          <p>彩虹影院的会员日固定在每周二，会员票价在同厅型基础上再减 15 元，但不可与团体票叠加。学生票需在到店取票时出示本人有效学生证，线上购票时选择“学生优惠”并按时到场核验即可。团体票以 10 人起订，需要提前一个工作日联系客服确认厅型与场次。</p>
+          <p>退改签方面，开场前 30 分钟以上可在线自助改签一次，改签需补差价但免收手续费；开场后不再受理退改。若遇放映故障，彩虹影院会在当日完成全额退款并附赠一张通兑券。</p>
+          <a class="more" href="#tickets">查看票务套餐 →</a>
+        </article>
+
+        <article class="post">
+          <h3>彩虹影院年末片单：适合一个人看的五部电影</h3>
+          <p class="meta">2026 年 11 月 25 日 · 片单栏目</p>
+          <p>一个人看电影不需要解释。彩虹影院整理了一份适合同行人数为零的片单，以剧情与悬疑两类为主。《十七号房客》适合深夜场，人少安静；《南方暖气》适合下午，阳光斜进厅内的时段尤其舒服；《水线之上》有映后交流，一个人去也不尴尬。</p>
+          <p>选购这类场次时，可以优先选择靠过道或每排最外一侧的座位，出入方便，也不会因为邻座空位影响情绪。彩虹影院在部分工作日下午还会开放“静音包场拼座”，单人也能享受宽松座位。</p>
+          <a class="more" href="#nowshowing">查看今日片单 →</a>
+        </article>
+
+        <article class="post">
+          <h3>彩虹影院技术更新：放映机亮度与音场季度校准说明</h3>
+          <p class="meta">2026 年 11 月 20 日 · 技术组</p>
+          <p>彩虹影院在每季度末对全部 12 个影厅进行一次放映与声学校准。激光放映主机重点检查灯泡亮度衰减曲线与色温偏移，光源亮度低于标准值 90% 时会安排更换模块。声学部分使用参考测试片校验环绕声道与低频分频，避免出现对白不清或低频糊成一片的情况。</p>
+          <p>校准期间，个别厅型可能临时换厅放映，已完成购票的观众会收到短信提醒并可选厅。我们也欢迎观众在散场后从前台领取反馈卡，针对画面亮度、音量和座椅舒适度提出意见，彩虹影院会把问题记录进下一次校准清单。</p>
+          <a class="more" href="#halls">查看影厅配置 →</a>
+        </article>
+
+        <article class="post">
+          <h3>彩虹影院周边生活：散场之后可以去哪</h3>
+          <p class="meta">2026 年 11 月 16 日 · 城市生活组</p>
+          <p>彩虹影院所在的街区在晚间仍然保持适度的烟火气。晚场散场后步行三分钟有几家营业到深夜的面馆与咖啡店，适合看片后聊几句再回家。周末白天则建议提前一小时到店，在街角书店或者影城二层的休息区翻翻当期片单册。</p>
+          <p>影城地下一层提供停车位，但周末 18:00 后较紧张。公共交通方面，地铁出入口与影城步行距离约 260 米，夜间散场后有加班公交线路。彩虹影院也在前台准备了免费的片单明信片，取用不限量。</p>
+          <a class="more" href="#visit">查看到店指引 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 票务套餐 ========== -->
+  <section class="alt" id="tickets">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Tickets &amp; Pass</span>
+        <h2>彩虹影院票务套餐与会员权益</h2>
+        <p>彩虹影院的票务结构尽量简单：按厅型定价，按使用周期区分套餐。以下价格与权益在 2026 年 12 月有效，最终以购票页面展示为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>彩虹影院主要票种与套餐对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">票种 / 套餐</th>
+              <th scope="col">适用厅型</th>
+              <th scope="col">价格</th>
+              <th scope="col">权益与说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>标准单场票</td>
+              <td>激光标准厅</td>
+              <td class="price">¥90 起</td>
+              <td>线上选座免附加费，开场前 30 分钟可自助改签一次。</td>
+            </tr>
+            <tr>
+              <td>巨幕单场票</td>
+              <td>巨幕厅 / 杜比声效厅</td>
+              <td class="price">¥125 起</td>
+              <td>含 3D 眼镜复用清洁服务，包场与映后谈场次自动加价 13 元。</td>
+            </tr>
+            <tr>
+              <td>亲子家庭套票</td>
+              <td>亲子厅</td>
+              <td class="price">¥168 / 2 人</td>
+              <td>一大一小组合，含儿童坐垫与一份爆米花小桶，身高 1.2 米以下免票（不占座）。</td>
+            </tr>
+            <tr>
+              <td>工作日观影卡</td>
+              <td>全厅型（不含特效厅加价日）</td>
+              <td class="price">¥399 / 10 次</td>
+              <td>周一至周四使用，有效期 180 天，可线上转赠好友一次。</td>
+            </tr>
+            <tr>
+              <td>学生优惠票</td>
+              <td>激光标准厅</td>
+              <td class="price">¥68 起</td>
+              <td>需出示本人有效学生证，工作日限购两张，节假日不适用。</td>
+            </tr>
+            <tr>
+              <td>团体包场</td>
+              <td>可指定厅型</td>
+              <td class="price">¥120 起 / 人</td>
+              <td>10 人起订，需提前一个工作日预约，含厅内字幕与音量定制。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="filter-note" style="margin-top:1rem">提示：彩虹影院会员日每周二，会员可在同厅型票价基础上再减 15 元，与团体包场不叠加。</p>
+    </div>
+  </section>
+
+  <!-- ========== 口碑数据 ========== -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Visitor Voices</span>
+        <h2>彩虹影院观众评价与数据</h2>
+        <p>下面这些数据来自彩虹影院近三个月的观众反馈卡与线上评价汇总，用于帮助第一次到店的观众建立预期，也便于我们持续调整排片与厅型配置。</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card"><b>8.2 / 10</b><span>综合观影满意度</span></div>
+        <div class="stat-card"><b>94%</b><span>愿意再次到彩虹影院观影</span></div>
+        <div class="stat-card"><b>4.7 / 5</b><span>座椅舒适度评分</span></div>
+        <div class="stat-card"><b>96%</b><span>线上选座流程一次完成率</span></div>
+      </div>
+      <blockquote>
+        “巨幕厅的音效比预想中干净，低频有力但不轰头。散场后走到地铁口不到三分钟，晚场也不担心回程。彩虹影院的选座界面标注了视距提示，第一次来也不会选错位置。”
+        <footer>—— 观众反馈 · 2026 年 11 月 · 巨幕厅《雾中第七夜》</footer>
+      </blockquote>
+      <blockquote>
+        “带孩子看《云上邮差》，亲子厅的灯光一直保留一点地脚灯，孩子中途去洗手间也不用摸黑。工作人员会主动提醒片长和间奏时间，这一点很实用。”
+        <footer>—— 观众反馈 · 2026 年 11 月 · 亲子厅《云上邮差》</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ========== 观影贴士 FAQ ========== -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>彩虹影院常见问题与观影贴士</h2>
+        <p>第一次到彩虹影院观影，比较常问的是选座、取票、带食物与改签规则。以下整理成可以直接展开查看的问答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>彩虹影院在线选座后，多久可以取票？</summary>
+          <div class="ans">完成支付即生成取票码，可以立即在前台自助机扫码取票，也可以在开场前 30 分钟内在人工柜台办理。若临时更换厅型，需到人工柜台重新打印。取票码请勿重复扫码，避免重复出票。</div>
+        </details>
+        <details>
+          <summary>可以带外带食物进入彩虹影院影厅吗？</summary>
+          <div class="ans">可以携带常温饮料与小份零食，气味明显的熟食、酒精饮品与带壳食品不建议带入。影厅门口提供免费储物格，超尺寸行李可寄存在前台，散场后凭寄存牌领取。</div>
+        </details>
+        <details>
+          <summary>带孩子去亲子厅，有身高和座位限制吗？</summary>
+          <div class="ans">身高 1.2 米以下儿童免票，但不单独占座，需与家长同座；身高 1.2 米及以上按儿童票计价并可独立座位。亲子厅座位扶手可翻折，方便低龄儿童靠坐。建议提前 10 分钟入场，现场有工作人员协助安置。</div>
+        </details>
+        <details>
+          <summary>彩虹影院的场次为什么会有不同的票价？</summary>
+          <div class="ans">票价主要由厅型与时段决定：激光标准厅基础价 90 元起，巨幕厅与杜比声效厅 125 元起，含映后谈或导演交流的场次加价 13 元。工作日下午为优惠时段，周末晚间为常规时段。所有加价项目在选座页面均有清晰标注。</div>
+        </details>
+        <details>
+          <summary>影片因故取消放映，彩虹影院如何处理？</summary>
+          <div class="ans">若遇放映设备故障或发行方撤片，彩虹影院会在开场前通过短信与购票页面告知，观众可选择改签其他场次或全额退款。已完成取票的观众可凭票根在柜台办理退款，并获赠一张通兑观影券。</div>
+        </details>
+        <details>
+          <summary>彩虹影院的会员日是哪一天，有哪些限制？</summary>
+          <div class="ans">会员日为每周二，会员在同厅型原价基础上减 15 元，每人最多购买 4 张。会员日不与学生优惠、团体包场、特惠活动价叠加。会员日的优惠按购票时间计算，周二购票、次日观影同样适用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 到店与预约 ========== -->
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Visit &amp; Booking</span>
+        <h2>彩虹影院到店指引与预约入口</h2>
+        <p>彩虹影院位于城市中心街区，周边有地铁与夜间公交接驳。以下为到店信息与团体观影预约入口，预约提交后客服会在一个工作日内确认。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>到店信息</h3>
+          <dl>
+            <dt>影城名称</dt><dd>彩虹影院（中心旗舰店）</dd>
+            <dt>营业时间</dt><dd>每日 09:30–24:00，节假日延长至 01:00</dd>
+            <dt>影城地址</dt><dd>城市中心区光影院街 18 号彩虹影城 3 层</dd>
+            <dt>公共交通</dt><dd>地铁 2 号线影院街站 B 口步行 260 米；夜间公交 N7 / N12 路直达</dd>
+            <dt>停车信息</dt><dd>地下一层车库，观影 3 小时内凭票根免费停车</dd>
+            <dt>客服热线</dt><dd>400-800-6688（09:30–23:00）</dd>
+          </dl>
+        </div>
+        <div class="contact-card">
+          <h3>预约与咨询</h3>
+          <p>团体包场、映后谈预约或生日专场，可通过下表提交需求。提交后我们会核对厅型与场次并回复确认。</p>
+          <form id="bookForm" novalidate>
+            <div class="form-row">
+              <div class="fld">
+                <label for="bkName">联系人</label>
+                <input type="text" id="bkName" name="name" placeholder="请输入称呼" autocomplete="name" required>
+              </div>
+              <div class="fld">
+                <label for="bkPhone">联系方式</label>
+                <input type="tel" id="bkPhone" name="phone" placeholder="手机号，便于回电" autocomplete="tel" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="fld">
+                <label for="bkHall">意向厅型</label>
+                <select id="bkHall" name="hall">
+                  <option value="激光标准厅">激光标准厅</option>
+                  <option value="巨幕厅">巨幕厅</option>
+                  <option value="亲子厅">亲子厅</option>
+                  <option value="杜比声效厅">杜比声效厅</option>
+                  <option value="暂不确定">暂不确定，希望客服推荐</option>
+                </select>
+              </div>
+              <div class="fld">
+                <label for="bkCount">预计人数</label>
+                <input type="number" id="bkCount" name="count" min="1" max="300" value="10">
+              </div>
+            </div>
+            <div class="form-row">
+              <button class="btn btn-primary" type="submit">提交预约需求</button>
+              <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            </div>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>彩虹影院</h4>
+        <p style="font-size:.9rem;color:#a9bcd8;max-width:38ch">彩虹影院是一间以社区观影体验为核心的精品影城，设有激光标准厅、巨幕厅、亲子厅与杜比声效厅，长期提供今日影讯、实时排片与在线选座服务。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#nowshowing">今日影讯</a></li>
+          <li><a href="#halls">影厅体验</a></li>
+          <li><a href="#news">观影资讯</a></li>
+          <li><a href="#tickets">票务套餐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#tickets">学生优惠票</a></li>
+          <li><a href="#tickets">亲子家庭套票</a></li>
+          <li><a href="#visit">团体包场预约</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>客服热线：400-800-6688</li>
+          <li>营业时间：09:30–24:00</li>
+          <li>地址：中心区光影院街 18 号 3 层</li>
+          <li>邮箱：service@caihongyingyuan.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 彩虹影院 · 让每一次观影更省心</span>
+      <span>本页影讯与场次信息以到店当日公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools" aria-label="快捷工具">
+  <button class="float-btn" id="topBtn" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 工具：Toast ---------- */
+  var toastEl = document.getElementById('toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    mainNav.classList.toggle('open', !open);
+    navToggle.setAttribute('aria-label', open ? '展开导航菜单' : '收起导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* ---------- 导航高亮（滚动监听） ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 影片筛选（搜索 + 标签） ---------- */
+  var filmGrid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(filmGrid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('filmSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var filterNote = document.getElementById('filterNote');
+  var activeCat = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var text = kw.toLowerCase();
+      var matchCat = (activeCat === '全部') || cat === activeCat;
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      filterNote.textContent = '没有找到匹配的影片，试试换一个关键词，例如“悬疑”“亲子”或片名。';
+    }else{
+      var catText = activeCat === '全部' ? '全部影片' : activeCat + '类影片';
+      filterNote.textContent = '当前展示' + catText + (q ? '（关键词“' + searchInput.value.trim() + '”）' : '') + '，共 ' + shown + ' 部。';
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞状态切换 ---------- */
+  filmGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var numEl = btn.querySelector('.likes-num');
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(numEl.textContent, 10) || 0;
+    if(pressed){
+      btn.setAttribute('aria-pressed','false');
+      numEl.textContent = Math.max(0, n - 1);
+      btn.firstChild.nodeValue = '♡ 想看的 ';
+      toast('已取消“想看”标记');
+    }else{
+      btn.setAttribute('aria-pressed','true');
+      numEl.textContent = n + 1;
+      btn.firstChild.nodeValue = '♥ 想看的 ';
+      toast('已加入“想看”清单');
+    }
+  });
+
+  /* ---------- 在线选座提示 ---------- */
+  document.getElementById('quickBook').addEventListener('click', function(){
+    document.getElementById('nowshowing').scrollIntoView({behavior:'smooth'});
+    setTimeout(function(){ searchInput.focus(); }, 600);
+    toast('请先在上方影讯中筛选影片与场次，再完成选座');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制，可直接分享给同行的朋友');
+      }, function(){
+        toast('复制未成功，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('本页链接已复制，可直接分享给同行的朋友'); }
+      catch(err){ toast('复制未成功，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 预约表单反馈 ---------- */
+  var bookForm = document.getElementById('bookForm');
+  var formMsg = document.getElementById('formMsg');
+  bookForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bkName').value.trim();
+    var phone = document.getElementById('bkPhone').value.trim();
+    var hall = document.getElementById('bkHall').value;
+    var count = document.getElementById('bkCount').value;
+    if(!name){ formMsg.style.color = '#b8371a'; formMsg.textContent = '请填写联系人称呼，方便我们回电确认。'; document.getElementById('bkName').focus(); return; }
+    if(!/^1[3-9]\d{9}$/.test(phone)){ formMsg.style.color = '#b8371a'; formMsg.textContent = '请填写 11 位手机号，用于确认厅型与场次。'; document.getElementById('bkPhone').focus(); return; }
+    formMsg.style.color = '#12b3a6';
+    formMsg.textContent = '已收到' + name + '的预约需求：' + hall + '，预计 ' + count + ' 人。客服将在 1 个工作日内联系 ' + phone;
+    toast('预约需求提交成功');
+    bookForm.reset();
+    document.getElementById('bkCount').value = 10;
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始筛选 ---------- */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "彩虹影院",
+  "alternateName": "彩虹影院中心旗舰店",
+  "description": "彩虹影院提供今日影讯、实时排片、在线选座与观影优惠，设有激光标准厅、巨幕厅、亲子厅与杜比声效厅。",
+  "url": "https://www.caihongyingyuan.example/",
+  "telephone": "400-800-6688",
+  "openingHours": "Mo-Su 09:30-24:00",
+  "priceRange": "¥68-¥138",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "光影院街 18 号彩虹影城 3 层",
+    "addressLocality": "城市中心区",
+    "addressRegion": "中心区",
+    "addressCountry": "CN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 31.2294,
+    "longitude": 121.4743
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "8.2",
+    "bestRating": "10",
+    "ratingCount": "2864"
+  },
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+  "sameAs": [
+    "https://www.caihongyingyuan.example/nowshowing"
+  ],
+  "makesOffer": [
+    {"@type": "Offer", "name": "标准单场票", "price": "90", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "巨幕单场票", "price": "125", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "亲子家庭套票", "price": "168", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "工作日观影卡", "price": "399", "priceCurrency": "CNY"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"彩虹影院在线选座后，多久可以取票？","acceptedAnswer":{"@type":"Answer","text":"完成支付即生成取票码，可以立即在前台自助机扫码取票，也可以在开场前 30 分钟内在人工柜台办理。"}},
+    {"@type":"Question","name":"可以带外带食物进入彩虹影院影厅吗？","acceptedAnswer":{"@type":"Answer","text":"可以携带常温饮料与小份零食，气味明显的熟食、酒精饮品与带壳食品不建议带入。"}},
+    {"@type":"Question","name":"带孩子去亲子厅，有身高和座位限制吗？","acceptedAnswer":{"@type":"Answer","text":"身高 1.2 米以下儿童免票但不单独占座；1.2 米及以上按儿童票计价并可独立座位。"}},
+    {"@type":"Question","name":"彩虹影院的场次为什么会有不同的票价？","acceptedAnswer":{"@type":"Answer","text":"票价主要由厅型与时段决定：激光标准厅基础价 90 元起，巨幕厅与杜比声效厅 125 元起，含映后谈场次加价 13 元。"}},
+    {"@type":"Question","name":"影片因故取消放映，彩虹影院如何处理？","acceptedAnswer":{"@type":"Answer","text":"彩虹影院会通过短信与购票页面告知，观众可选择改签其他场次或全额退款，并获赠一张通兑观影券。"}},
+    {"@type":"Question","name":"彩虹影院的会员日是哪一天，有哪些限制？","acceptedAnswer":{"@type":"Answer","text":"会员日为每周二，会员在同厅型原价基础上减 15 元，每人最多购买 4 张，不与学生优惠、团体包场叠加。"}}
+  ]
+}
+</script>
+</body>
+          </html>
